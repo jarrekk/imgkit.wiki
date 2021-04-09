@@ -2,6 +2,19 @@
 
 **Added**
 
+More unit tests for IMGkit code.
+
+**Changed**
+
+Improve code quality.
+
+**Fixed**
+
+
+## [1.2.0] - 2018-04-07
+
+**Added**
+
 **Changed**
 
 Use GH actions for CI/CD.
